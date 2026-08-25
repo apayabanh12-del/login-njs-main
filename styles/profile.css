@@ -1,0 +1,266 @@
+/* ====================================================
+   --- 4. PANEL BIODATA LENGKAP (TEMA GRADASI LUXURY) ---
+   ==================================================== */
+
+/* Kotak Profil: Desain Putih Bersih Terisolasi di dalam .home */
+.profile-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 24px;
+  margin: 15px 0;
+  text-align: left;
+  border: 1px solid #f3f4f6;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02), 
+              0 4px 20px rgba(99, 102, 241, 0.05);
+}
+
+/* Pengaturan Tata Letak Foto Profil (Avatar) */
+.profile-card div[style*="text-align: center"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Frame Foto Melingkar dengan Efek Ring Menyala */
+.profile-card img {
+  width: 100px !important;
+  height: 100px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #6366f1;
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25);
+  transition: transform 0.3s ease;
+}
+.profile-card img:hover {
+  transform: scale(1.05) rotate(3deg);
+}
+
+/* --- MODIFIKASI TOMBOL CHOOSE FILE (UPLOAD FOTO) --- */
+/* --- BUTTON UPLOAD FOTO ESTETIK GANTINYA CHOOSE FILE --- */
+.btn-upload-avatar {
+  display: inline-block;
+  padding: 8px 20px;
+  background: linear-gradient(135deg, #6366f1, #4f46e5); /* Gradasi ungu senada tema */
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.btn-upload-avatar:hover {
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-upload-avatar:active {
+  transform: translateY(0);
+}
+
+
+/* --- TAMPILAN MODE BACA (PROFIL SOSMED) --- */
+.profile-card h3 {
+  color: #1e1b4b;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 6px 0 !important;
+  letter-spacing: -0.5px;
+}
+
+.profile-card p[style*="font-style: italic"] {
+  color: #6b7280 !important;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 16px 0 !important;
+}
+
+.profile-card hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, rgba(99, 102, 241, 0.2), rgba(99, 102, 241, 0.05));
+  margin: 14px 0;
+}
+
+/* Baris Informasi Detail (Gender, No HP, dll) */
+.profile-card div[style*="margin-top"], 
+.profile-card div:not([style]) {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 8px;
+}
+.profile-card strong {
+  color: #4f46e5;
+  font-weight: 600;
+  display: inline-block;
+  width: 110px;
+}
+
+/* Desain Link Sosial Media (Instagram & LinkedIn) */
+.profile-card a[target="_blank"] {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+.profile-card a[style*="e1306c"]:hover {
+  background: #fdf2f8;
+  color: #d01757 !important;
+  border-color: #fbcfe8;
+  transform: translateY(-2px);
+}
+.profile-card a[style*="0077b5"]:hover {
+  background: #f0fdf4;
+  color: #005582 !important;
+  border-color: #bbf7d0;
+  transform: translateY(-2px);
+}
+
+/* --- TAMPILAN MODE FORM INPUT EDIT --- */
+.profile-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Merombak Seluruh Elemen Input, Textarea, dan Select */
+.profile-card input[type="text"],
+.profile-card input[type="tel"],
+.profile-card input[type="url"],
+.profile-card input[type="date"],
+.profile-card select,
+.profile-card textarea {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #1f2937;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.profile-card input:focus,
+.profile-card select:focus,
+.profile-card textarea:focus {
+  border-color: #6366f1;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.15);
+}
+
+.profile-card textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* --- PERBAIKAN STRUKTUR TOMBOL (BATAL DI KIRI, SIMPAN DI KANAN DAN DOMINAN) --- */
+/* Mencari pembungkus tombol di dalam form */
+.profile-card form div[style*="display: flex"] {
+  display: flex !important;
+  flex-direction: row !important; /* Memaksa tombol sebaris kesamping */
+  gap: 12px !important;
+  margin-top: 10px !important;
+  width: 100% !important;
+}
+
+/* Tombol Merah "Batal" (Dipaksa Pindah Kiri & Ukuran Lebih Kecil) */
+.profile-card button[style*="ef4444"] {
+  order: 1 !important; /* Urutan pertama (Kiri) */
+  flex: 1 !important;  /* Ukuran porsi lebih kecil */
+  border: 0;
+  padding: 12px 0;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.2);
+  transition: all 0.3s ease;
+}
+.profile-card button[style*="ef4444"]:hover {
+  background: linear-gradient(135deg, #dc2626, #b91c1c) !important;
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Tombol Hijau "Simpan Profil" (Dipaksa Pindah Kanan & Lebih Lebar/Dominan) */
+.profile-card button[type="submit"] {
+  order: 2 !important; /* Urutan kedua (Kanan) */
+  flex: 2 !important;  /* Jauh lebih lebar dibanding tombol batal (Dominan) */
+  border: 0;
+  padding: 12px 0;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
+  transition: all 0.3s ease;
+}
+.profile-card button[type="submit"]:hover {
+  background: linear-gradient(135deg, #059669, #047857) !important;
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+  transform: translateY(-2px);
+}
+
+/* --- PERBAIKAN STRUKTUR TOMBOL (SIMPAN DI KIRI & DOMINAN, BATAL DI KANAN) --- */
+
+/* Tombol Hijau "Simpan Profil" (Pindah ke KIRI dan Jauh Lebih Lebar/Dominan) */
+.profile-card button[type="submit"] {
+  order: 1 !important; /* Urutan pertama (Kiri) */
+  flex: 2 !important;  /* Porsi ukuran 2x lebih lebar (Dominan) */
+  border: 0;
+  padding: 12px 0;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
+  transition: all 0.3s ease;
+}
+.profile-card button[type="submit"]:hover {
+  background: linear-gradient(135deg, #059669, #047857) !important;
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Tombol Merah "Batal" (Pindah ke KANAN dan Ukuran Lebih Kecil) */
+.profile-card button[style*="ef4444"] {
+  order: 2 !important; /* Urutan kedua (Kanan) */
+  flex: 1 !important;  /* Porsi ukuran lebih kecil */
+  border: 0;
+  padding: 12px 0;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.2);
+  transition: all 0.3s ease;
+}
+.profile-card button[style*="ef4444"]:hover {
+  background: linear-gradient(135deg, #dc2626, #b91c1c) !important;
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.35);
+  transform: translateY(-2px);
+}
+
