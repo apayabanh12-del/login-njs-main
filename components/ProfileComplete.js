@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API_URL = "http://localhost/Login-njs-main/api.php";
+const API_URL = "http://localhost/Login-njs-main-dito/api.php";
 
 export default function ProfileComplete({ setMessage }) {
   const [isEditing, setIsEditing] = useState(false);

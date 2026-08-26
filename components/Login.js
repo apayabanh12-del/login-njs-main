@@ -3,7 +3,7 @@ import ProfileComplete from "./ProfileComplete";
 
 
 // GANTI ini sesuai domain Laragon lu (localhost/nama-folder atau namafolder.test)
-const API_URL = "http://localhost/Login-njs-main/api.php";
+const API_URL = "http://localhost/Login-njs-main-dito/api.php";
 
 async function callApi(payload) {
   const res = await fetch(API_URL, {
